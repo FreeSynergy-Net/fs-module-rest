@@ -15,3 +15,20 @@ These are the open items for this repo.
 - [ ] Release caller (package build) once RB-3 has content.
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. "In a call" activity has no source · a card, out of scope for the first activity step
+- [ ] 21.12. Finish the break-law sources (RB-0) · Law texts verified only for Germany; still missing: EU directive 2003/88/EC, Austria, Switzerland, a source for the 20-20-20 eye rule, DGUV licence, licences of all texts
+- [ ] 21.12. No presence source exists · the presence enum is display only; no module reports online or away
+- [ ] 21.12. Notification channel · Until a notification module exists, the prompt form is the only channel
+- [ ] 21.12. Only the person may start a break or set quiet time · A run, an AI, a bot or a group never can; kit row and mutant needed
+- [ ] 21.12. Presenting state from the Windows shell query · decision whether the shell notification-state query, which gives no content, is acceptable for the "presenting" flag (decision needed)
+- [ ] 21.12. RB-3: module core · Break states, active-time counters on the device, break profiles, commands rest.status, now, postpone, skip, quiet and hold; waits for RB-1, OB-2 and PT-2
+- [ ] 21.12. RB-4: prompt and settings forms · Variants note, overlay and overlay-locked; texts as text objects
+- [ ] 21.12. RB-5: locked variant · Shared save runs before the lock; unsaved work kept as drafts; exit for assistive technology; full review
+- [ ] 21.12. RB-6: group policy as a permit floor · Accept flow and proof that nothing leaves the device; full review
+- [ ] 21.12. Release caller once RB-3 has content
+- [ ] 21.12. Remove the placeholder scaffold.toml · In the same commit that adds the first Cargo.toml
+- [ ] 21.12. Rest breaks in Scaffold · A rest module (rest breaks) comes out of the box in Scaffold and can be switched off
+- [ ] 21.12. Rest module needs full review · The rest module is not light: device lock, human-only and needs the full review
+- [ ] 21.12. Rest module needs OS adapters · Rest needs operating system activity adapters for Wayland and Windows and an interface after 0.7.0; skeleton only
+- [ ] 21.12. Shared official scope object for holidays and rest laws · one small object for the official regional scope, used by both public holidays and rest laws, instead of a kind inheritance
+- [ ] 21.12. Time recording is a separate program · documenting working time is not this module; its own cut
